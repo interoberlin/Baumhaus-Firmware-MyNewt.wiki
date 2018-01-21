@@ -1,12 +1,4 @@
-# newtmgr findings
-
-Use precompiled debian-binaries for `newt` and `newtmgr` from
-
-```conf
-deb https://raw.githubusercontent.com/runtimeco/debian-mynewt/master latest main
-```
-
-See[Installing newtmgr](https://mynewt.apache.org/master/newtmgr/install_linux/)
+	
 ## Commands
 
 Assuming you have a BLE device named _BHL-2ef0789d56f6_ you could add a `newtmgr` connection definition as 
